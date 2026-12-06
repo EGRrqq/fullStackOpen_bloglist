@@ -52,7 +52,7 @@
     "babel-jest": "^29.4.3",
     "babel-loader": "^9.1.2",
     "css-loader": "^6.7.3",
-    "cypress": "^12.6.0",
+    "cypress": "^16.5.0",
     "eslint": "^8.27.0",
     "eslint-plugin-cypress": "^2.12.1",
     "eslint-plugin-jest": "^27.2.1",
@@ -65,7 +65,7 @@
     "webpack": "^5.75.0",
     "webpack-cli": "^5.0.1",
     "webpack-dev-middleware": "^6.0.1",
-    "webpack-dev-server": "^4.11.1"
+    "webpack-dev-server": "^6.1.0"
   },
   "jest": {
     "testEnvironment": "node"
